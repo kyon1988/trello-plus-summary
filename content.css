@@ -1,0 +1,136 @@
+/* ===========================
+   Quick Entry UI (NEW)
+   =========================== */
+#wk-plus-effort-summary .wk-plus-entry {
+  display: grid;
+  grid-template-columns: 0.8fr 1fr 1fr 1.6fr auto;
+  gap: 8px;
+  align-items: end;
+  margin: 8px 0 6px 0;
+}
+
+#wk-plus-effort-summary .wk-plus-field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+}
+
+#wk-plus-effort-summary .wk-plus-label {
+  font-size: 11px;
+  color: #5e6c84;
+  font-weight: 600;
+}
+
+#wk-plus-effort-summary .wk-plus-input {
+  height: 32px;
+  padding: 6px 8px;
+  border-radius: 6px;
+  border: 1px solid rgba(9, 30, 66, 0.13);
+  background: #fff;
+  color: #172b4d;
+  font-size: 12px;
+}
+
+#wk-plus-effort-summary .wk-plus-input:focus {
+  outline: none;
+  border-color: rgba(0, 121, 191, 0.6);
+  box-shadow: 0 0 0 2px rgba(0, 121, 191, 0.15);
+}
+
+#wk-plus-effort-summary .wk-plus-insert {
+  height: 32px;
+  padding: 0 10px;
+  border-radius: 6px;
+  border: 1px solid rgba(9, 30, 66, 0.13);
+  background: #0c66e4;
+  color: #fff;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+#wk-plus-effort-summary .wk-plus-insert:hover {
+  filter: brightness(0.95);
+}
+
+#wk-plus-effort-summary .wk-plus-preview {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+  font-size: 12px;
+  padding: 6px 8px;
+  border-radius: 6px;
+  background: rgba(9, 30, 66, 0.04);
+  color: #172b4d;
+  margin-bottom: 6px;
+}
+
+#wk-plus-effort-summary .wk-plus-message {
+  font-size: 12px;
+  color: #5e6c84;
+  padding: 4px 2px 8px 2px;
+  opacity: 0;
+  transform: translateY(-2px);
+  transition: opacity 150ms ease, transform 150ms ease;
+}
+
+#wk-plus-effort-summary .wk-plus-message--show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+#wk-plus-effort-summary .wk-plus-message[data-kind="ok"] {
+  color: #216e4e;
+}
+
+#wk-plus-effort-summary .wk-plus-message[data-kind="warn"] {
+  color: #ae2e24;
+}
+
+/* Dark mode tweaks */
+@media (prefers-color-scheme: dark) {
+  #wk-plus-effort-summary .wk-plus-label {
+    color: #c7d1db !important;
+  }
+
+  #wk-plus-effort-summary .wk-plus-input {
+    background: #111 !important;
+    color: #fff !important;
+    border-color: #444 !important;
+  }
+
+  #wk-plus-effort-summary .wk-plus-preview {
+    background: rgba(255, 255, 255, 0.06) !important;
+    color: #fff !important;
+  }
+}
+
+/* Button stack (NEW) */
+#wk-plus-effort-summary .wk-plus-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+#wk-plus-effort-summary .wk-plus-clear {
+  height: 32px;
+  padding: 0 10px;
+  border-radius: 6px;
+  border: 1px solid rgba(9, 30, 66, 0.13);
+  background: rgba(9, 30, 66, 0.06);
+  color: #172b4d;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+#wk-plus-effort-summary .wk-plus-clear:hover {
+  filter: brightness(0.97);
+}
+
+@media (prefers-color-scheme: dark) {
+  #wk-plus-effort-summary .wk-plus-clear {
+    background: rgba(255, 255, 255, 0.10) !important;
+    color: #fff !important;
+    border-color: #444 !important;
+  }
+}

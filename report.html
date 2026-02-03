@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Trello Plus Report</title>
+  <link rel="stylesheet" href="report.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div>
+      <div class="title">Trello Plus Report</div>
+      <div class="subtitle" id="subtitle">Loading…</div>
+    </div>
+    <div class="meta" id="meta"></div>
+    <div class="controls">
+      <button id="btnSync" type="button" class="btn">Sync Now</button>
+      <button id="btnBackfill" type="button" class="btn btn-secondary">Backfill 30 days</button>
+    </div>
+  </header>
+
+  <main>
+    <div id="status" class="status">Loading data…</div>
+    <div id="tableWrap" class="table-wrap" hidden></div>
+  </main>
+
+  <script src="report.js"></script>
+</body>
+</html>
